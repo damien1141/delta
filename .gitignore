@@ -1,0 +1,14 @@
+# Build output
+bin/
+web/dist/
+
+# Dependencies
+web/node_modules/
+
+# Runtime artifacts
+*.tmp
+*.log
+
+# OS / editor noise
+.DS_Store
+*.swp
